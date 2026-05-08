@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.card{
+    background-color: #F8EFFD;
+}
+.btn-top{
+    background-color: #DAB0F5;
+}
